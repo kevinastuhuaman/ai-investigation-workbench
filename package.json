@@ -1,0 +1,26 @@
+{
+  "name": "ai-investigation-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro check && astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "test": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.9",
+    "@lucide/astro": "^1.24.0",
+    "astro": "^7.0.7",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  },
+  "overrides": {
+    "esbuild": "0.28.1"
+  }
+}

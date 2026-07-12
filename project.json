@@ -1,0 +1,30 @@
+{
+  "name": "AI Investigation Workbench",
+  "author": "Kevin Astuhuaman",
+  "type": "interactive product study",
+  "status": "public-safe prototype",
+  "summary": "A bounded AI investigation interface that exposes scope, evidence, contradictions, unknowns, confidence, and human approval.",
+  "product_questions": [
+    "What may the agent do autonomously?",
+    "How should incomplete evidence affect the diagnosis?",
+    "Where must a human remain accountable?"
+  ],
+  "capabilities": [
+    "scenario selection",
+    "pre-execution plan review",
+    "evidence provenance",
+    "contradiction and unknown handling",
+    "bounded confidence",
+    "human approval",
+    "inconclusive closure",
+    "audit-trail framing"
+  ],
+  "stack": ["Astro", "TypeScript", "Lucide", "Playwright", "axe-core"],
+  "data": "fictional commerce scenarios only",
+  "license": "MIT",
+  "links": {
+    "demo": "https://kevinastuhuaman.github.io/ai-investigation-workbench/",
+    "portfolio": "https://portfolio.kevinastuhuaman.com",
+    "github": "https://github.com/kevinastuhuaman"
+  }
+}
